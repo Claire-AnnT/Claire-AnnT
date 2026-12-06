@@ -51,5 +51,5 @@ I turn complex product requirements into reliable backend services and intuitive
 
 ## ✉️ Get in Touch
 
-![Email](https://img.shields.io/badge/-Email-mediumslateblue?style=for-the-badge&logoColor=white&logo=protonmail)
-![Upwork](https://img.shields.io/badge/UpWork-%236FDA44.svg?style=for-the-badge&logo=Upwork&logoColor=white)
+[![Email](https://img.shields.io/badge/-Email-mediumslateblue?style=for-the-badge&logoColor=white&logo=protonmail)](mailto:claireann.telemaque@proton.me)
+[![Upwork](https://img.shields.io/badge/UpWork-%236FDA44.svg?style=for-the-badge&logo=Upwork&logoColor=white)](https://www.upwork.com/freelancers/~01f2aa9cfb9094660c)
